@@ -32,8 +32,6 @@
 
 ## Contact & Collaboration
 
-## Contact & Collaboration
-
 We welcome practical collaboration in Rust engineering, blockchain infrastructure, software QA, Linux deployment, and Python automation.
 
 **Hire on LaborX:** https://laborx.com/freelancers/users/id485370
