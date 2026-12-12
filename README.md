@@ -32,9 +32,14 @@
 
 ## Contact & Collaboration
 
+## Contact & Collaboration
+
 We welcome practical collaboration in Rust engineering, blockchain infrastructure, software QA, Linux deployment, and Python automation.
 
-To discuss a project, **open an Issue in this repository** with a short description of the scope, target environment, expected deliverables, and timeline. Please do not post passwords, private keys, or other secrets.
+**Hire on LaborX:** https://laborx.com/freelancers/users/id485370
+
+To discuss a project, open an Issue in this repository with a short description of the scope, target environment, expected deliverables, and timeline. Please do not post passwords, private keys, or other secrets.
+
 
 ---
 
